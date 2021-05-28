@@ -38,3 +38,10 @@
 * **Port:** _สามารถดูได้ใน Device Manage หรือหากใช้บอร์ดที่มี Driver ตรงจะโชว์ Port พร้อมชื่อบอร์ด_
 * กดปุ่ม upload และรอจนกว่าจะขึ้น Done Uploading... ตามภาพ
 ![](https://github.com/Wolfnest-Studio/KiTSUNE-SOKUDO/blob/main/image/IDE_04.png) 
+
+วิธีการเลือกซื้อบอร์ด แนะนำให้ซื้อตัวที่มีชิป usb to serial ที่เป็นชิป mega16u2 ที่มีราคาสูงกว่า CH340 แทนเพราะจะใช้ง่ายกว่าไม่ต้องลง Driver เพิ่ม
+* ชิป mega16u2  
+![](https://github.com/Wolfnest-Studio/KiTSUNE-SOKUDO/blob/main/image/Arduino_ATchip.jpg)  
+
+* ชิป CH340  
+![](https://github.com/Wolfnest-Studio/KiTSUNE-SOKUDO/blob/main/image/Arduino_ch340.jpg)  
