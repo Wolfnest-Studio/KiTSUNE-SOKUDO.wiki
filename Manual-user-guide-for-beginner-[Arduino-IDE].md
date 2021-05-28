@@ -1,4 +1,3 @@
-# Manual user guide for beginner _[Arduino IDE]_
 ### ดาวน์โหลด IDE
 1. ดาวน์โหลดโปรแกรม [Arduino IDE](https://www.arduino.cc/en/software) ตาม OS ที่ใช้
 ![](https://github.com/Wolfnest-Studio/KiTSUNE-SOKUDO/blob/main/image/Arduino_download.png)  
