@@ -6,6 +6,7 @@
 * Laser Detector Module
 * Laser 5V
 * LCD 2004 with LCD IIC module (สามารถซื้อแยกมาประกอบกันได้)
+* Push button switch
 * Jumper wire male - female
 
 ***
