@@ -32,14 +32,22 @@
 ให้กดปุ่ม compile และดูผลว่า terminal ได้ฟ้อง error หรือไม่ตามภาพ
 ![](https://github.com/Wolfnest-Studio/KiTSUNE-SOKUDO/blob/main/image/IDE_03.png)  
 
-ขั้นตอนการอัพโหลดให้ไปตั้งค่า บอร์ดที่ใช้ และ Port ของอุปกรณ์  
+ขั้นตอนการอัพโหลด เชื่อม USB ระหว่างบอร์ดและคอมพิวเตอร์และให้ไปตั้งค่า _บอร์ดที่ใช้_ และ _Port_ ของอุปกรณ์  
 โดยไปที่แถบ **Tools** โดยเลือก
 * **Board: "Arduino UNO"** _หรือบอร์ดชนิดอื่นที่รองรับ_
 * **Port:** _สามารถดูได้ใน Device Manage หรือหากใช้บอร์ดที่มี Driver ตรงจะโชว์ Port พร้อมชื่อบอร์ด_
 * กดปุ่ม upload และรอจนกว่าจะขึ้น Done Uploading... ตามภาพ
 ![](https://github.com/Wolfnest-Studio/KiTSUNE-SOKUDO/blob/main/image/IDE_04.png) 
 
-วิธีการเลือกซื้อบอร์ด แนะนำให้ซื้อตัวที่มีชิป usb to serial ที่เป็นชิป mega16u2 ที่มีราคาสูงกว่า CH340 แทนเพราะจะใช้ง่ายกว่าไม่ต้องลง Driver เพิ่ม
+วิธีการเลือกซื้อบอร์ด แนะนำให้ซื้อตัวที่มีชิป usb to serial ที่เป็นชิป mega16u2 ที่มีราคาสูงกว่า CH340 แทนเพราะจะใช้ง่ายกว่าไม่ต้องลง Driver เพิ่ม  
+**ทั้งคู่สามารถใช้ได้เหมือนกัน** ต่างกันที่  
+  
+| ชิป | ลงไดร์เวอร์เพิ่ม | แสดงชื่อ Port |
+|---|---|---|
+| Mega16u2 | ❌ | ✔ |
+| CH340 | ✔ | ❌ |
+
+  
 * ชิป mega16u2  
 ![](https://github.com/Wolfnest-Studio/KiTSUNE-SOKUDO/blob/main/image/Arduino_ATchip.jpg)  
 
