@@ -20,6 +20,8 @@
 
 ### laser detector module pinout and install
 ในการซื้อโมดูลบางร้านจะไม่ได้ประกอบตัว Transistor laser มาให้ ให้ติดตั้งตามรูป  
+> [ข้อแนะนำ] ควรทำ hood บังเซ็นเซอร์ด้วยเพราะเซนเซอร์ทำงานในย่านความถี่ visible light ทำให้รบกวรการทำงานได้  
+  
 ![](https://github.com/Wolfnest-Studio/KiTSUNE-SOKUDO/blob/main/image/LSD_Po.png)  
   
   
