@@ -16,6 +16,15 @@
 > SDA = A4  
 > SCL = A5  
 
+| Label | Zone | Pin | หน้าที่/ความหมาย |
+|:---:|:---:|---|---|
+|VCC|POWER|3.3V or 5V _(Recommend)_|ขั้ว +|
+|GND|POWER|GND|ขั้ว -|
+|SDA|ANALOG or DIGITAL|A4 or SDA pin|สายข้อมูล Digital|
+|SCL|ANALOG or DIGITAL|A5 or SCL pin|สายสัญญาณ Clock|
+|SIG [GPIO2]|DIGITAL|2|สัญญาณจากเซ็นเซอร์|
+|GPIO 3|DIGITAL|3|รีเซ็ตค่า|
+
 ***
 
 ### laser detector module pinout and install
